@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>立高生機｜澎湖三日旅行</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            fuji: '#3B7AAE',
+            cream: '#FFF9F1',
+            rose: '#D9A6A1',
+            warm: '#8B8178'
+          },
+          boxShadow: {
+            soft: '0 18px 45px rgba(59,122,174,.14)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Noto Sans TC", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at 12px 12px, rgba(217,166,161,.2) 2px, transparent 2.5px),
+        linear-gradient(145deg, #fffaf2 0%, #f8ebe5 48%, #fff 100%);
+      background-size: 26px 26px, 100% 100%;
+      color: #423b35;
+    }
+    .k-card {
+      border: 1px solid rgba(217,166,161,.35);
+      border-radius: 28px;
+      background: rgba(255,255,255,.9);
+      box-shadow: 0 18px 45px rgba(59,122,174,.12);
+    }
+    .pill {
+      border-radius: 999px;
+      padding: .35rem .7rem;
+      font-size: .75rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .photo {
+      height: 11rem;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 24px;
+    }
+    .photo-tall { height: 13.5rem; }
+    .timeline:before {
+      content: "";
+      position: absolute;
+      left: 1.05rem;
+      top: 1.2rem;
+      bottom: 1.2rem;
+      width: 2px;
+      background: linear-gradient(#3B7AAE, #D9A6A1);
+      opacity: .35;
+    }
+  </style>
+</head>
+
+<body class="pb-32">
+  <header id="top" class="px-5 pt-6">
+    <section class="k-card overflow-hidden">
+      <div class="relative">
+        <img src="assets/hot/cover.jpeg" alt="澎湖 HOT 一夏三日遊" class="h-44 w-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#423b35]/55 to-transparent"></div>
+        <div class="absolute bottom-5 left-5 right-5 text-white">
+          <p class="text-sm font-black">2026 / 07 / 02 - 07 / 04</p>
+          <h1 class="mt-1 text-3xl font-black leading-tight">立高生機<br>澎湖三日旅行</h1>
+        </div>
+      </div>
+
+      <div class="relative p-6">
+        <div class="absolute -right-10 -top-10 h-36 w-36 rounded-full bg-rose/25"></div>
+        <p class="text-sm leading-7 text-warm">
+          布袋港出發，北環島、戀夏東海一日遊、海洋牧場與馬公老城散步，一次收進澎湖的海色、玄武岩、漁村風味與人文故事。
+        </p>
+
+        <div class="mt-5 grid grid-cols-1 gap-3 text-sm sm:grid-cols-3">
+          <div class="rounded-3xl bg-[#F8EFE8] p-4">
+            <i class="fa-solid fa-ship text-fuji"></i>
+            <p class="mt-1 font-bold">去程</p>
+            <p class="text-xs text-warm">07/02 布袋 → 馬公</p>
+            <p class="text-xs text-warm">太吉之星2號 09:45</p>
+          </div>
+
+          <div class="rounded-3xl bg-[#EEF6FB] p-4">
+            <i class="fa-solid fa-ship text-fuji"></i>
+            <p class="mt-1 font-bold">回程</p>
+            <p class="text-xs text-warm">07/04 馬公 → 布袋</p>
+            <p class="text-xs text-warm">滿天星1號 16:00</p>
+          </div>
+
+          <div class="rounded-3xl bg-[#FFF5F4] p-4">
+            <i class="fa-solid fa-hotel text-fuji"></i>
+            <p class="mt-1 font-bold">住宿</p>
+            <p class="text-xs text-warm">快樂渡假村</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main class="mt-6 space-y-8 px-5">
+    <section id="info" class="k-card p-5">
+      <h2 class="text-xl font-black text-fuji">出團小卡</h2>
+
+      <div class="mt-4 space-y-4 text-sm">
+        <div>
+          <p class="font-black text-rose">公司統一集合</p>
+          <p class="mt-1">
+            <i class="fa-solid fa-location-dot w-6 text-rose"></i>
+            雲林縣土庫鎮石廟里溪心168號
+          </p>
+          <p class="mt-1">
+            <i class="fa-solid fa-clock w-6 text-rose"></i>
+            出發時間：07:10
+          </p>
+        </div>
+
+        <div class="rounded-3xl bg-[#F8EFE8] p-4">
+          <p class="font-black text-fuji">
+            <i class="fa-solid fa-ship mr-2"></i>船班資訊
+          </p>
+          <p class="mt-2 text-warm">07月02日 布袋 / 馬公 - 太吉之星2號，開船 09:45</p>
+          <p class="mt-1 text-warm">07月04日 馬公 / 布袋 - 滿天星1號，開船 16:00</p>
+        </div>
+
+        <div>
+          <p>
+            <i class="fa-solid fa-phone w-6 text-rose"></i>
+            快樂渡假村：06-927-1368
+          </p>
+          <p class="mt-1">
+            <i class="fa-solid fa-map w-6 text-rose"></i>
+            澎湖縣馬公市陽明里海埔路85號
+          </p>
+          <p class="mt-1">
+            <i class="fa-solid fa-id-card w-6 text-rose"></i>
+            登船請帶身分證、健保卡或護照
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="photos" class="space-y-4">
+      <div>
+        <p class="text-sm font-bold text-rose">PHOTO GUIDE</p>
+        <h2 class="text-2xl font-black text-fuji">餐食 / 行程照片</h2>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3">
+        <figure class="k-card p-2">
+          <img src="assets/hot/banyan.jpeg" alt="通樑古榕" class="photo">
+          <figcaption class="px-2 pb-2 pt-3 text-xs font-bold text-warm">通樑古榕</figcaption>
+        </figure>
+        <figure class="k-card p-2">
+          <img src="assets/hot/basalt.jpeg" alt="大菓葉柱狀玄武岩" class="photo">
+          <figcaption class="px-2 pb-2 pt-3 text-xs font-bold text-warm">大菓葉玄武岩</figcaption>
+        </figure>
+        <figure class="k-card p-2">
+          <img src="assets/hot/terns.jpg" alt="東海燕鷗巡航" class="photo">
+          <figcaption class="px-2 pb-2 pt-3 text-xs font-bold text-warm">東海巡航</figcaption>
+        </figure>
+        <figure class="k-card p-2">
+          <img src="assets/hot/ocean-farm.jpeg" alt="海洋牧場" class="photo">
+          <figcaption class="px-2 pb-2 pt-3 text-xs font-bold text-warm">海洋牧場</figcaption>
+        </figure>
+        <figure class="k-card p-2">
+          <img src="assets/hot/tianhou.jpeg" alt="澎湖天后宮" class="photo">
+          <figcaption class="px-2 pb-2 pt-3 text-xs font-bold text-warm">開台天后宮</figcaption>
+        </figure>
+        <figure class="k-card p-2">
+          <img src="assets/hot/hotel-room-b.jpeg" alt="快樂渡假村房型" class="photo">
+          <figcaption class="px-2 pb-2 pt-3 text-xs font-bold text-warm">住宿房型</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="day1" class="space-y-4">
+      <div>
+        <p class="text-sm font-bold text-rose">DAY 1｜2026/07/02</p>
+        <h2 class="text-2xl font-black text-fuji">北環島經典地標</h2>
+        <p class="mt-2 text-sm leading-7 text-warm">
+          集合前往布袋港搭船，抵達馬公後展開北環島：通樑古榕、跨海大橋、二崁古厝、大菓葉玄武岩、雙曲橋，再到媽宮觀光工廠與澎澄免稅店。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-3 gap-2">
+        <img src="assets/hot/banyan.jpeg" alt="通樑古榕" class="photo h-24">
+        <img src="assets/hot/bridge.jpeg" alt="澎湖地標" class="photo h-24">
+        <img src="assets/hot/basalt.jpeg" alt="大菓葉柱狀玄武岩" class="photo h-24">
+      </div>
+
+      <div class="relative timeline space-y-4">
+        <article class="k-card ml-8 p-5">
+          <span class="pill bg-blue-100 text-fuji">交通</span>
+          <h3 class="mt-3 text-lg font-black">布袋港搭船至馬公</h3>
+          <p class="mt-2 text-sm text-warm">09:45 搭乘太吉之星2號啟航，抵達後由專車迎接。</p>
+          <p class="mt-3 text-sm">💡 拍照小技巧：登船前可拍船身與港口合照，廣角留多一點天空會更有出發感。</p>
+          <p class="mt-2 text-sm">📜 歷史文化：布袋港是嘉義往返澎湖的重要海上門戶，也是南台灣常見的離島旅遊起點。</p>
+        </article>
+
+        <article class="k-card ml-8 p-5">
+          <span class="pill bg-emerald-100 text-emerald-700">景點</span>
+          <h3 class="mt-3 text-lg font-black">通樑古榕</h3>
+          <p class="mt-2 text-sm text-warm">保安宮前超過三百年的老榕樹，氣根成蔭，是澎湖少見的大面積綠蔭景觀。</p>
+          <p class="mt-3 text-sm">💡 拍照小技巧：站在樹蔭邊緣往廟埕方向拍，人物會被自然綠蔭包住。</p>
+          <p class="mt-2 text-sm">📜 歷史文化：古榕與保安宮共同形成村落信仰中心，見證通樑聚落生活。</p>
+        </article>
+
+        <article class="k-card ml-8 p-5">
+          <span class="pill bg-emerald-100 text-emerald-700">景點</span>
+          <h3 class="mt-3 text-lg font-black">澎湖跨海大橋</h3>
+          <p class="mt-2 text-sm text-warm">澎湖精神地標之一，橋身如長虹跨海，海景視野開闊。</p>
+          <p class="mt-3 text-sm">💡 拍照小技巧：站在橋頭拱門下方，讓拱門、道路與海面形成延伸感。</p>
+          <p class="mt-2 text-sm">📜 歷史文化：跨海大橋串連白沙與西嶼，曾是澎湖交通與觀光的重要象徵。</p>
+        </article>
+
+        <article class="k-card ml-8 p-5">
+          <span class="pill bg-emerald-100 text-emerald-700">景點</span>
+          <h3 class="mt-3 text-lg font-black">二崁古厝</h3>
+          <p class="mt-2 text-sm text-warm">保存閩南式聚落風貌，古厝牆上的褒歌很有在地趣味。</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="pill bg-amber-100 text-amber-700">#必買</span>
+          </div>
+          <p class="mt-3 text-sm">💡 拍照小技巧：用窄巷當前景，人物站在紅磚牆旁，照片很有老街感。</p>
+          <p class="mt-2 text-sm">📜 歷史文化：二崁聚落以陳氏古厝群聞名，呈現澎湖移民與宗族生活記憶。</p>
+        </article>
+
+        <article class="k-card ml-8 p-5">
+          <span class="pill bg-emerald-100 text-emerald-700">景點</span>
+          <h3 class="mt-3 text-lg font-black">大菓葉柱狀玄武岩</h3>
+          <p class="mt-2 text-sm text-warm">壯麗玄武岩搭配藍色海岸線，是澎湖最具代表性的地質景觀。</p>
+          <p class="mt-3 text-sm">💡 拍照小技巧：人物站遠一點，讓玄武岩柱狀紋理完整入鏡，更顯氣勢。</p>
+          <p class="mt-2 text-sm">📜 歷史文化：澎湖群島由火山活動形成，柱狀節理是岩漿冷卻收縮後留下的自然紋路。</p>
+        </article>
+
+        <article class="k-card ml-8 p-5">
+          <span class="pill bg-pink-100 text-pink-700">購物</span>
+          <h3 class="mt-3 text-lg font-black">媽宮觀光工廠、澎澄免稅店</h3>
+          <p class="mt-2 text-sm text-warm">認識黑糖糕文化，也可採買精品、美妝與澎湖伴手禮。</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="pill bg-red-100 text-red-700">#必吃</span>
+            <span class="pill bg-amber-100 text-amber-700">#必買</span>
+          </div>
+          <p class="mt-3 text-sm">💡 拍照小技巧：黑糖糕出爐區適合拍手作感特寫，免稅店可拍戰利品平鋪照。</p>
+          <p class="mt-2 text-sm">📜 歷史文化：黑糖糕是澎湖代表性糕點，柔軟口感與黑糖香很受旅人喜愛。</p>
+        </article>
+      </div>
+
+      <div class="rounded-3xl bg-white/80 p-5 text-sm shadow-soft">
+        <b>👗 建議穿著：</b>輕薄上衣、防曬外套、好走鞋。<br>
+        <b>☀️ 天氣提示：</b>北環島日照強、風大，帽子要能固定，記得補水與防曬。
+      </div>
+    </section>
+
+    <section id="day2" class="space-y-4">
+      <div>
+        <p class="text-sm font-bold text-rose">DAY 2｜2026/07/03</p>
+        <h2 class="text-2xl font-black text-fuji">戀夏東海一日遊</h2>
+        <p class="mt-2 text-sm leading-7 text-warm">
+          歧頭遊艇碼頭搭船出航，跟著專業導覽認識澎湖東海島嶼、玄武岩地景與漁村生活。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3">
+        <img src="assets/hot/beach.jpeg" alt="澎澎灘" class="photo">
+        <img src="assets/hot/intertidal.jpeg" alt="潮間帶體驗" class="photo">
+      </div>
+
+      <article class="k-card p-5">
+        <span class="pill bg-indigo-100 text-indigo-700">活動</span>
+        <h3 class="mt-3 text-lg font-black">世界遺產玄武岩巡航＋餵食燕鷗</h3>
+        <p class="mt-2 text-sm text-warm">巡航員貝文房四寶、澎澎灘、鳥嶼、雞善嶼等東海島嶼。燕鷗餵食為季節性活動，實際航線會依天氣與潮汐調整。</p>
+        <p class="mt-3 text-sm">💡 拍照小技巧：玄武岩巡航時用手機廣角拍島嶼線條，餵食燕鷗建議開啟連拍。</p>
+        <p class="mt-2 text-sm">📜 歷史文化：澎湖東海島嶼多由火山活動形成，玄武岩柱狀節理是澎湖最具代表性的地質名片。</p>
+      </article>
+
+      <article class="k-card p-5">
+        <span class="pill bg-indigo-100 text-indigo-700">活動</span>
+        <h3 class="mt-3 text-lg font-black">傳統手線圈釣魚</h3>
+        <p class="mt-2 text-sm text-warm">由老船長帶領前往秘密釣點，體驗澎湖傳統手線釣魚，尋找珊瑚礁魚類與底棲性魚種。</p>
+        <p class="mt-3 text-sm">💡 拍照小技巧：釣到魚時請教練協助拿穩，人物面向光線，拍起來最有成就感。</p>
+        <p class="mt-2 text-sm">📜 歷史文化：手線釣是澎湖傳統漁法之一，簡單工具背後藏著漁民判斷水流、魚群與海底地形的經驗。</p>
+      </article>
+
+      <article class="k-card p-5">
+        <span class="pill bg-indigo-100 text-indigo-700">活動</span>
+        <h3 class="mt-3 text-lg font-black">海上紓壓戲水</h3>
+        <p class="mt-2 text-sm text-warm">船上備有海上盪鞦韆、SUP立槳、溜滑梯、海上魔毯、泳圈、跳海挑戰，也提供蛙鏡可浮潛探索海底世界。</p>
+        <p class="mt-3 text-sm">💡 拍照小技巧：SUP、溜滑梯與跳海建議用錄影或連拍，回看時再截最自然的一張。</p>
+        <p class="mt-2 text-sm">📜 歷史文化：澎湖海域清澈、潮汐變化明顯，海上活動結合了離島生活與觀光休閒文化。</p>
+      </article>
+
+      <article class="k-card p-5">
+        <span class="pill bg-red-100 text-red-700">食物</span>
+        <h3 class="mt-3 text-lg font-black">鳥嶼登島＋漁村風味午餐</h3>
+        <p class="mt-2 text-sm text-warm">登上鳥嶼進行廟宇導覽，品嘗當地漁村風味餐，六菜一湯。午餐後可自由活動，到鳥嶼各景點拍照。</p>
+        <div class="mt-3 flex flex-wrap gap-2">
+          <span class="pill bg-red-100 text-red-700">#必吃</span>
+        </div>
+        <p class="mt-3 text-sm">💡 拍照小技巧：午餐可拍滿桌海味俯視照，登島散步時用廟宇、港邊小船當背景。</p>
+        <p class="mt-2 text-sm">📜 歷史文化：鳥嶼是典型漁村聚落，廟宇信仰與海洋生活緊密相連。</p>
+      </article>
+
+      <article class="k-card p-5">
+        <span class="pill bg-indigo-100 text-indigo-700">活動</span>
+        <h3 class="mt-3 text-lg font-black">潮間帶體驗</h3>
+        <p class="mt-2 text-sm text-warm">體驗傳統抱墩漁法、敲石蚵，觀察螃蟹、螺類等潮間帶生物，充滿自然驚喜。</p>
+        <p class="mt-3 text-sm">💡 拍照小技巧：低角度拍潮池倒影與小生物，記得不要用手電筒直射太久，保護生態。</p>
+        <p class="mt-2 text-sm">📜 歷史文化：抱墩是澎湖傳統潮間帶捕魚智慧，利用石堆與潮汐變化取得漁獲。</p>
+      </article>
+
+      <div class="rounded-3xl bg-white/80 p-5 text-sm shadow-soft">
+        <b>👗 建議穿著：</b>泳衣、快乾衣、防滑涼鞋或拖鞋，另帶毛巾、替換衣物、防水袋。<br>
+        <b>☀️ 天氣提示：</b>海上日曬與反光強，請加強防曬並補水；集合時間以教練公告為主，若遇風浪不佳，行程可能依安全考量調整。
+      </div>
+    </section>
+
+    <section id="day3" class="space-y-4">
+      <div>
+        <p class="text-sm font-bold text-rose">DAY 3｜2026/07/04</p>
+        <h2 class="text-2xl font-black text-fuji">海洋牧場與馬公老城</h2>
+        <p class="mt-2 text-sm leading-7 text-warm">
+          住宿出發，前往海上皇宮海洋牧場，接著市區觀光：開台天后宮、四眼井、中央老街，16:00 啟航返回台灣。
+        </p>
+      </div>
+
+      <img src="assets/hot/ocean-farm.jpeg" alt="海洋牧場" class="photo photo-tall">
+
+      <article class="k-card p-5">
+        <span class="pill bg-indigo-100 text-indigo-700">活動</span>
+        <h3 class="mt-3 text-lg font-black">海上皇宮・海洋牧場 10:00</h3>
+        <p class="mt-2 text-sm text-warm">搭船前往海洋牧場，體驗釣花枝、餵食海鱺，並享用現烤鮮蚵。</p>
+        <div class="mt-3 flex flex-wrap gap-2">
+          <span class="pill bg-red-100 text-red-700">#必吃</span>
+        </div>
+        <p class="mt-3 text-sm">💡 拍照小技巧：烤蚵與海景同框最有澎湖味，手拿鮮蚵拍近景很吸睛。</p>
+        <p class="mt-2 text-sm">📜 歷史文化：海洋牧場展現澎湖近海養殖與觀光結合的地方特色。</p>
+      </article>
+
+      <article class="k-card p-5">
+        <span class="pill bg-emerald-100 text-emerald-700">景點</span>
+        <h3 class="mt-3 text-lg font-black">開台天后宮、四眼井、中央老街</h3>
+        <p class="mt-2 text-sm text-warm">走訪全台最古老媽祖廟、百年古井與馬公最具歷史韻味的老街。</p>
+        <div class="mt-3 flex flex-wrap gap-2">
+          <span class="pill bg-amber-100 text-amber-700">#必買</span>
+          <span class="pill bg-red-100 text-red-700">#必吃</span>
+        </div>
+        <p class="mt-3 text-sm">💡 拍照小技巧：天后宮拍屋脊剪黏細節，四眼井拍井口俯視，老街適合拍紅磚與巷弄透視。</p>
+        <p class="mt-2 text-sm">📜 歷史文化：天后宮已有四百多年歷史，「媽宮」也是馬公地名由來的重要線索。</p>
+      </article>
+
+      <article class="k-card p-5">
+        <span class="pill bg-pink-100 text-pink-700">購物</span>
+        <h3 class="mt-3 text-lg font-black">澎湖特色伴手禮</h3>
+        <p class="mt-2 text-sm text-warm">玄武岩印章、干貝醬、菊花餅、鹹餅、風茹茶、西衛麵線、奶油花生酥、仙人掌精油霜。</p>
+        <div class="mt-3 flex gap-2">
+          <span class="pill bg-amber-100 text-amber-700">#必買</span>
+        </div>
+        <p class="mt-3 text-sm">💡 拍照小技巧：伴手禮用奶白背景平放，搭配船票或明信片，會有旅行收集感。</p>
+        <p class="mt-2 text-sm">📜 歷史文化：澎湖物產常與風、海、玄武岩地質相關，形成獨特的島嶼味道。</p>
+      </article>
+
+      <div class="rounded-3xl bg-white/80 p-5 text-sm shadow-soft">
+        <b>👗 建議穿著：</b>舒適步行鞋、透氣上衣，老街採買可帶小提袋。<br>
+        <b>☀️ 天氣提示：</b>市區步行多，午後容易悶熱；16:00 返航前留意登船時間。
+      </div>
+    </section>
+
+    <section id="tips" class="space-y-4">
+      <div>
+        <p class="text-sm font-bold text-rose">TRAVEL TIPS</p>
+        <h2 class="text-2xl font-black text-fuji">澎湖出發前提醒</h2>
+      </div>
+
+      <article class="k-card p-5">
+        <div class="flex items-center gap-3">
+          <div class="grid h-11 w-11 place-items-center rounded-full bg-[#EEF6FB] text-fuji">
+            <i class="fa-solid fa-ship text-lg"></i>
+          </div>
+          <h3 class="text-lg font-black">澎湖搭船注意事項</h3>
+        </div>
+
+        <div class="mt-5 space-y-4 text-sm leading-7 text-warm">
+          <div>
+            <p class="font-black text-[#423b35]">請提早報到</p>
+            <p>建議開船前 30–60 分鐘抵達碼頭辦理報到，以免錯過登船時間。</p>
+          </div>
+          <div>
+            <p class="font-black text-[#423b35]">務必攜帶身分證件</p>
+            <p>請攜帶身分證、健保卡或駕照；孩童可帶健保卡，登船時可能需要查驗。</p>
+          </div>
+          <div>
+            <p class="font-black text-[#423b35]">容易暈船者請提前準備</p>
+            <p>建議於開船前 30 分鐘服用暈船藥，並避免空腹或吃太飽。搭船時可坐船尾或中間位置，較不易暈眩。</p>
+          </div>
+          <div>
+            <p class="font-black text-[#423b35]">上下船注意安全</p>
+            <p>上下船請依工作人員指示，注意階梯高低差，避免滑倒。</p>
+          </div>
+          <div>
+            <p class="font-black text-[#423b35]">海象影響班次</p>
+            <p>若遇風浪過大或天候不佳，船班可能延誤或取消，請配合現場公告。</p>
+          </div>
+          <div>
+            <p class="font-black text-[#423b35]">貴重物品請隨身攜帶</p>
+            <p>手機、錢包、證件等重要物品請勿放行李托運。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="k-card p-5">
+        <div class="flex items-center gap-3">
+          <div class="grid h-11 w-11 place-items-center rounded-full bg-[#FFF5F4] text-rose">
+            <i class="fa-solid fa-suitcase-rolling text-lg"></i>
+          </div>
+          <h3 class="text-lg font-black">澎湖建議攜帶物品</h3>
+        </div>
+
+        <div class="mt-5 grid gap-3 text-sm">
+          <div class="rounded-3xl bg-[#FFF9F1] p-4">
+            <p class="font-black text-fuji"><i class="fa-solid fa-sun mr-2 text-rose"></i>防曬用品，非常重要</p>
+            <p class="mt-2 text-warm">防曬乳 SPF50+、帽子或遮陽帽、太陽眼鏡、薄外套或防曬外套、陽傘。</p>
+            <p class="mt-2 text-xs leading-6 text-rose">澎湖日照強烈，即使陰天也很容易曬黑曬傷。</p>
+          </div>
+
+          <div class="rounded-3xl bg-white/70 p-4">
+            <p class="font-black text-fuji"><i class="fa-solid fa-shirt mr-2 text-rose"></i>衣物用品</p>
+            <p class="mt-2 text-warm">輕便透氣衣物、替換衣物、拖鞋或涼鞋、泳衣。</p>
+          </div>
+
+          <div class="rounded-3xl bg-white/70 p-4">
+            <p class="font-black text-fuji"><i class="fa-solid fa-kit-medical mr-2 text-rose"></i>個人藥品</p>
+            <p class="mt-2 text-warm">暈船藥、腸胃藥、感冒藥、防蚊液、OK 繃。</p>
+          </div>
+
+          <div class="rounded-3xl bg-white/70 p-4">
+            <p class="font-black text-fuji"><i class="fa-solid fa-mobile-screen-button mr-2 text-rose"></i>3C 與隨身用品</p>
+            <p class="mt-2 text-warm">手機、充電器、行動電源、相機、防水袋。</p>
+          </div>
+
+          <div class="rounded-3xl bg-white/70 p-4">
+            <p class="font-black text-fuji"><i class="fa-solid fa-water mr-2 text-rose"></i>玩水必備</p>
+            <p class="mt-2 text-warm">毛巾、防水手機套、防滑鞋或溯溪鞋。</p>
+          </div>
+        </div>
+
+        <div class="mt-5 rounded-3xl bg-[#EEF6FB] p-4 text-sm leading-7 text-warm">
+          <p class="font-black text-fuji"><i class="fa-solid fa-lightbulb mr-2"></i>小提醒</p>
+          <p class="mt-1">澎湖風大、日曬強、早晚有溫差，建議洋蔥式穿搭。若有搭乘快艇、跳島行程，務必提前休息，避免暈浪。</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <nav class="fixed bottom-4 left-1/2 z-50 w-[92%] max-w-md -translate-x-1/2 rounded-full border border-white/60 bg-white/85 px-3 py-3 shadow-soft backdrop-blur-xl">
+    <div class="grid grid-cols-5 text-center text-xs font-bold text-warm">
+      <a href="#top" class="text-fuji"><i class="fa-solid fa-house block text-lg"></i>總覽</a>
+      <a href="#day1"><i class="fa-solid fa-bridge block text-lg"></i>D1</a>
+      <a href="#day2"><i class="fa-solid fa-water block text-lg"></i>D2</a>
+      <a href="#day3"><i class="fa-solid fa-store block text-lg"></i>D3</a>
+      <a href="#tips"><i class="fa-solid fa-circle-info block text-lg"></i>提醒</a>
+    </div>
+  </nav>
+</body>
+</html>
